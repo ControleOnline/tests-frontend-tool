@@ -1,0 +1,21 @@
+{
+  "version": "0.0.1",
+  "rc": 1,
+  "branch": "rc/0.0.1-rc.1",
+  "baseMaster": "215fc19061d0b96793432347d8a2b7e4d73f2c85",
+  "baseTag": "v0.0.0",
+  "tasks": [
+    33
+  ],
+  "taskRepository": "ControleOnline/tests-frontend-tool",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/tests-frontend-tool": "15a1728cb334c2713bef1a506ae56fff9a3089a4"
+  },
+  "sources": {
+    "task-33": "a73cb5bcd4012b7d59b7d07c302f625fd955c318"
+  },
+  "validation": {
+    "rc1": "Pacote agents-brain-community#574 em lote (Kim 24/12): so a renomeacao agents-mcp -> agents-brain-community, sem mudanca de codigo."
+  }
+}
